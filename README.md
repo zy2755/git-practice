@@ -2,7 +2,9 @@
 
 这里放的是个人主页「小睦聚合」的源码。
 
-- 线上地址：https://xiaomu-home-97792.app.workbuddy.host/?sharecode=A5CJKJ56T5
+- 线上地址（GitHub Pages）：https://zy2755.github.io/zy2755/
+  —— 源文件同时放在 `zy2755/zy2755` 仓库根目录（profile README 也在这个仓库里，两者互不影响）
+- 线上地址（旧的 WorkBuddy 托管）：https://xiaomu-home-97792.app.workbuddy.host/?sharecode=A5CJKJ56T5
   —— **必须带 `?sharecode=A5CJKJ56T5` 这一段**，去掉就返回 403「链接不完整」（2026-11-13 平台升级后改的规则）
 - 本地预览：直接双击 `index.html`
 - 文件分工：
@@ -21,6 +23,25 @@
 
 > 约定：每次改动都在这里记一笔，写清「时间 · 改了什么 · 为什么」。
 > 最新的写在最上面。
+
+### 2026-12-02 11:38 — 项目卡换掉 fork 来的项目；补兜底；上 GitHub Pages
+
+**改了什么：**
+
+1. 项目卡第一条 `rustyfiles` → `project-hub`。
+   原因：`rustyfiles` 是自己 **fork 的别人项目**（`isFork=true`），挂在"我的项目"里名不副实；
+   换成自己写的 project-hub（本地项目 ↔ GitHub 仓库管理面板）。
+2. 修老问题：`index.html` 的静态兜底里，「仪表盘」少了「阿里云百炼」一条（`data.js` 有、兜底没有）；
+   同时补上兜底导航里缺的「我的项目」入口。只有 JS 没加载时才会露出来，但既然发现了就一并修。
+3. `data.js?v=9` → `?v=10`（改了被 `<script>` 引用的文件，按约定升号）。
+4. 部署到 GitHub Pages：仓库 `zy2755/zy2755`（同名 profile 仓库），Pages 源 `main` / 根目录，
+   地址 `https://zy2755.github.io/zy2755/`。**README.md 保持原样**，profile 页不受影响。
+
+**验证：** 数据自查 0 问题；线上首页 `HTTP 200`、58,828 字节，含 `project-hub` 与「阿里云百炼」，
+`rustyfiles` 计数 0；`data.js/theme.css/og-image.js/favicon.svg/bg-pc.svg` 全部 200。
+
+**注意：** 以后改完要发两处——`git push` 到 `git-practice`（源码），
+再把站点文件同步进 `zy2755/zy2755` 根目录 push（Pages 才更新）。
 
 ### 2026-11-13 21:35 — 平台升级后重新发布（链接带上了 sharecode）
 

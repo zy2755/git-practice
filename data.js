@@ -217,6 +217,7 @@ const siteData = siteResultOf({
   nav: [
     { id: "top",   name: "首页" },
     { id: "links", name: "一些小链接" },
+    { id: "projects", name: "我的项目" },
     { id: "dash",  name: "仪表盘" },
     { id: "dongman", name: "动漫" },
     { id: "notes", name: "一些碎碎念" }
@@ -231,6 +232,20 @@ const siteData = siteResultOf({
         { text: "这里是国内可用的", link: "https://fankuhub.com/", linkText: "动漫查询库" },
         { text: "看看", link: "https://mirrorchyan.com/zh/get-start", linkText: "Mirror酱" },
         { text: "我不要", link: "https://www.autohanding.com/", linkText: "手抄作业" }
+      ]
+    },
+    {
+      id: "projects",
+      title: "我的项目",
+      // 这里列的是 GitHub（zy2755）上自己做的小工具，按"最近还在动的"挑了几件。
+      // 想看全部就点最后那条，直接进仓库列表。
+      items: [
+        { text: "最近在写", link: "https://github.com/zy2755/project-hub", linkText: "project-hub", tail: "，本地项目与 GitHub 仓库的管理面板，免开终端就能提交推送" },
+        { text: "还有", link: "https://github.com/zy2755/MuFileTools", linkText: "MuFileTools", tail: "，PDF / 图片格式转换的桌面小工具" },
+        { text: "顺手做的", link: "https://github.com/zy2755/chunkdl", linkText: "chunkdl", tail: "，纯标准库的断点续传下载器" },
+        { text: "剪视频用得上", link: "https://github.com/zy2755/video-frame-grab", linkText: "video-frame-grab", tail: "，拖进一段视频，精确抠出某一帧" },
+        { text: "上课老记不住教室，于是", link: "https://github.com/zy2755/AnonSchedule", linkText: "AnonSchedule", tail: "，Kotlin 写的课程表 App" },
+        { text: "其余的都在这儿，慢慢搬：", link: "https://github.com/zy2755?tab=repositories", linkText: "GitHub 仓库列表" }
       ]
     },
     {

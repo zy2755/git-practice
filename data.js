@@ -244,7 +244,7 @@ const siteData = siteResultOf({
         { text: "还有", link: "https://github.com/zy2755/MuFileTools", linkText: "MuFileTools", tail: "，PDF / 图片格式转换的桌面小工具" },
         { text: "顺手做的", link: "https://github.com/zy2755/chunkdl", linkText: "chunkdl", tail: "，纯标准库的断点续传下载器" },
         { text: "剪视频用得上", link: "https://github.com/zy2755/video-frame-grab", linkText: "video-frame-grab", tail: "，拖进一段视频，精确抠出某一帧" },
-        { text: "上课老记不住教室，于是", link: "https://github.com/zy2755/AnonSchedule", linkText: "AnonSchedule", tail: "，Kotlin 写的课程表 App" },
+        { text: "上课老记不住教室，于是", link: "https://zy2755.github.io/AnonSchedule/", linkText: "AnonSchedule", tail: "，Kotlin 写的课程表 App" },
         { text: "其余的都在这儿，慢慢搬：", link: "https://github.com/zy2755?tab=repositories", linkText: "GitHub 仓库列表" }
       ]
     },

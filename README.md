@@ -24,6 +24,12 @@
 > 约定：每次改动都在这里记一笔，写清「时间 · 改了什么 · 为什么」。
 > 最新的写在最上面。
 
+### 2026-12-03 12:56 — AnonSchedule 指向它的网页版
+
+项目卡里 AnonSchedule 的链接：`github.com/zy2755/AnonSchedule` → `https://zy2755.github.io/AnonSchedule/`
+（仓库页是代码，网页版才是能直接打开的课表，对"点进来看看"的人更友好）。
+`index.html` 兜底同步、`data.js?v=10 → ?v=11`。新链接实测 200，标题「课程表 · AnonSchedule — 课表，不用记」。
+
 ### 2026-12-02 11:38 — 项目卡换掉 fork 来的项目；补兜底；上 GitHub Pages
 
 **改了什么：**
